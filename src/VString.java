@@ -5,7 +5,7 @@ String name = "Senha";
     System.out.println("Tamanho: " + length); // length --> verifica o tamanho da string (ótimo para validar senhas e input que exigem tamanho máximo)*/
 
     /* char letter = name.charAt(0);
-    System.out.println(letter); // charAr() --> acessar um caractere pelo índice*/
+    System.out.println(letter); // charAt() --> acessar um caractere pelo índice*/
 
     /*  int index = name.lastIndexOf('n'); // indexOf() e lastIndexOf() - encontrar a posição de caracteres(encontrar padroes nas string)
     System.out.println(index);*/
