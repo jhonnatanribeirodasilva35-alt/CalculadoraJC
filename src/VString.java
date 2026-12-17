@@ -26,6 +26,11 @@ String name = "Senha";
         System.out.println("Seu nome contém um espaço.");
     } else{
         System.out.println("Seu nome não contém espaços");
-    } */
+    }
 
+    */
+
+    /*  if(name.equals("Senha")){
+       System.out.println(" Seu nome não pode ser 'Senha'"); // equals() --> compara string com sensibilidade a maiúscula/ minúscula
+   } */
 }
